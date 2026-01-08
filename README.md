@@ -24,3 +24,6 @@ main.jsx
 ## How to Run
 npm install
 npm run dev
+
+##Github Repo
+https://github.com/AHSAINI0405/Notes-App.git
